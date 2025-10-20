@@ -1,0 +1,935 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Mulish:ital,wght@0,200..1000;1,200..1000&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="regulator.css" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+
+  <body>
+    <!-- Header -->
+    <header class="header">
+      <!-- Logo -->
+      <div class="header__container">
+        <div class="header__left">
+          <a href="index.html" class="header__logo">
+            <img src="assets/logo-img.png" alt="" class="header__logo-img" />
+            <div class="header__logo-text--wrap">
+              <p class="header__logo-bold">NAPP</p>
+              <p class="header__logo-subtitle">NATIONAL AGENCY</p>
+              <p class="header__logo-description">OF PERSPECTIVE PROJECTS</p>
+            </div>
+          </a>
+
+          <!-- Nav -->
+          <nav class="header__nav">
+            <ul class="header__nav-list">
+              <li class="header__nav-item">
+                <a href="index.html"><span data-i18n="nav1"></span></a>
+              </li>
+              <li class="header__nav-item">
+                <a href="services.html"><span data-i18n="nav2"></span></a>
+              </li>
+              <li class="header__nav-item header__nav-item--active">
+                <a href="regulator.html"><span data-i18n="nav3"></span></a>
+              </li>
+            </ul>
+            <!-- SINGLE underline outside the ul -->
+            <span class="header__nav-underline"></span>
+          </nav>
+        </div>
+
+        <!-- Language -->
+        <div class="header__right">
+          <div class="header__language language-dropdown">
+            <button class="language-dropdown__btn">
+              <span class="language-dropdown__current">Русский</span>
+            </button>
+            <ul class="language-dropdown__menu">
+              <li class="language-dropdown__option" data-lang="ru">
+                <img
+                  class="language-dropdown__flag"
+                  src="assets/ru.png"
+                  alt="RU"
+                />
+                Русский
+              </li>
+              <li class="language-dropdown__option" data-lang="uz">
+                <img
+                  class="language-dropdown__flag"
+                  src="assets/uz.png"
+                  alt="UZ"
+                />
+                O'zbekcha
+              </li>
+              <li class="language-dropdown__option" data-lang="en">
+                <img
+                  class="language-dropdown__flag"
+                  src="assets/en.png"
+                  alt="EN"
+                />
+                English
+              </li>
+            </ul>
+          </div>
+          <div class="header__login magnetic-button">
+            <img src="assets/login-icon.png" alt="" />
+            <p class="header__login-text" data-i18n="cabinet"></p>
+          </div>
+
+          <!-- Burger -->
+          <div class="burger" id="burger">
+            <span></span>
+            <span></span>
+            <span></span>
+          </div>
+
+          <!-- Dropdown -->
+          <div class="dropdown" id="dropdown">
+            <a href="index.html" data-i18n="nav1"></a>
+            <a href="regulator.html" data-i18n="nav2"></a>
+            <a href="service.html" data-i18n="nav3"></a>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <div class="regulator">
+      <div class="regulator__container">
+        <p class="regulator__subtitle" data-i18n="regulator_subtitle"></p>
+
+        <div class="mini-regulator">
+          <div class="mini-regulator__box">
+            <button
+              data-mini="law"
+              class="mini-regulator__btn mini-regulator__btn--active"
+            >
+              <span data-i18n="law"></span>
+            </button>
+
+            <button data-mini="president" class="mini-regulator__btn">
+              <span data-i18n="president"></span>
+            </button>
+
+            <button data-mini="parlament" class="mini-regulator__btn">
+              <span data-i18n="parlament"></span>
+            </button>
+
+            <button data-mini="act" class="mini-regulator__btn">
+              <span data-i18n="act"></span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Variants -->
+        <div
+          id="law"
+          class="mini-regulator__variant mini-regulator__variant--active"
+        >
+          <div class="mini-reguator__box">
+            <div class="mini-regulator__row">
+              <div class="mini-regulator__document">
+                <span
+                  class="mini-regulator__message-title"
+                  data-i18n="violation_title"
+                ></span>
+              </div>
+
+              <div class="mini-regulator__number">
+                <span
+                  class="mini-regulator__message-title"
+                  data-i18n="num_title"
+                ></span>
+              </div>
+
+              <div class="mini-regulator__date">
+                <span
+                  class="mini-regulator__message-title"
+                  data-i18n="term_title"
+                ></span>
+              </div>
+            </div>
+
+            <div class="mini-regulator__row">
+              <div class="mini-regulator__document">
+                <div
+                  class="mini-regulator__category"
+                  data-i18n="category_law"
+                ></div>
+
+                <span
+                  class="mini-regulator__message-text"
+                  data-i18n="regulator.v1.name"
+                >
+                </span>
+              </div>
+
+              <div class="mini-regulator__number">
+                <span
+                  class="mini-regulator__message-text"
+                  data-i18n="regulator.v1.number"
+                >
+                </span>
+              </div>
+
+              <div class="mini-regulator__date">
+                <span
+                  class="mini-regulator__message-text"
+                  data-i18n="regulator.v1.date"
+                >
+                </span>
+                <div class="mini-regulator__download-box">
+                  <a href="https://lex.uz/ru/docs/2662541"> 
+                    <img
+                      class="mini-regulator__download"
+                      src="assets/chain.png"
+                      alt="Download"
+                    />
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <div class="mini-regulator__row">
+              <div class="mini-regulator__document">
+                <div
+                  class="mini-regulator__category"
+                  data-i18n="category_law"
+                ></div>
+
+                <span
+                  class="mini-regulator__message-text"
+                  data-i18n="regulator.v2.name"
+                >
+                </span>
+              </div>
+
+              <div class="mini-regulator__number">
+                <span
+                  class="mini-regulator__message-text"
+                  data-i18n="regulator.v2.number"
+                >
+                </span>
+              </div>
+
+              <div class="mini-regulator__date">
+                <span
+                  class="mini-regulator__message-text"
+                  data-i18n="regulator.v2.date"
+                >
+                </span>
+                <div class="mini-regulator__download-box">
+                  <a href="https://lex.uz/ru/docs/2382411">
+                    <img
+                      class="mini-regulator__download"
+                      src="assets/chain.png"
+                      alt="Download"
+                    />
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <div class="mini-regulator__row">
+              <div class="mini-regulator__document">
+                <div
+                  class="mini-regulator__category"
+                  data-i18n="category_law"
+                ></div>
+
+                <span
+                  class="mini-regulator__message-text"
+                  data-i18n="regulator.v3.name"
+                >
+                </span>
+              </div>
+
+              <div class="mini-regulator__number">
+                <span
+                  class="mini-regulator__message-text"
+                  data-i18n="regulator.v3.number"
+                >
+                </span>
+              </div>
+
+              <div class="mini-regulator__date">
+                <span
+                  class="mini-regulator__message-text"
+                  data-i18n="regulator.v3.date"
+                >
+                </span>
+                <div class="mini-regulator__download-box">
+                  <a href="https://lex.uz/ru/docs/2462670">
+                    <img
+                      class="mini-regulator__download"
+                      src="assets/chain.png"
+                      alt="Download"
+                    />
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div id="president" class="mini-regulator__variant">
+          <div class="mini-reguator__box">
+            <div class="mini-regulator__row">
+              <div class="mini-regulator__document">
+                <span
+                  class="mini-regulator__message-title"
+                  data-i18n="violation_title"
+                ></span>
+              </div>
+
+              <div class="mini-regulator__number">
+                <span
+                  class="mini-regulator__message-title"
+                  data-i18n="num_title"
+                ></span>
+              </div>
+
+              <div class="mini-regulator__date">
+                <span
+                  class="mini-regulator__message-title"
+                  data-i18n="term_title"
+                ></span>
+              </div>
+            </div>
+
+            <div class="mini-regulator__row">
+              <div class="mini-regulator__document">
+                <div
+                  class="mini-regulator__category"
+                  data-i18n="category_resolution"
+                ></div>
+
+                <span
+                  class="mini-regulator__message-text"
+                  data-i18n="regulator.v4.name"
+                >
+                </span>
+              </div>
+
+              <div class="mini-regulator__number">
+                <span
+                  class="mini-regulator__message-text"
+                  data-i18n="regulator.v4.number"
+                >
+                </span>
+              </div>
+
+              <div class="mini-regulator__date">
+                <span
+                  class="mini-regulator__message-text"
+                  data-i18n="regulator.v4.date"
+                >
+                </span>
+                <div class="mini-regulator__download-box">
+                  <a href="https://lex.uz/ru/docs/6590029">
+                    <img
+                      class="mini-regulator__download"
+                      src="assets/chain.png"
+                      alt="Download"
+                    />
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <div class="mini-regulator__row">
+              <div class="mini-regulator__document">
+                <div
+                  class="mini-regulator__category"
+                  data-i18n="category_resolution"
+                ></div>
+
+                <span
+                  class="mini-regulator__message-text"
+                  data-i18n="regulator.v5.name"
+                >
+                </span>
+              </div>
+
+              <div class="mini-regulator__number">
+                <span
+                  class="mini-regulator__message-text"
+                  data-i18n="regulator.v5.number"
+                >
+                </span>
+              </div>
+
+              <div class="mini-regulator__date">
+                <span
+                  class="mini-regulator__message-text"
+                  data-i18n="regulator.v5.date"
+                >
+                </span>
+                <div class="mini-regulator__download-box">
+                  <a href="https://lex.uz/ru/docs/6277774">
+                    <img
+                      class="mini-regulator__download"
+                      src="assets/chain.png"
+                      alt="Download"
+                    />
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <div class="mini-regulator__row">
+              <div class="mini-regulator__document">
+                <div
+                  class="mini-regulator__category"
+                  data-i18n="category_resolution"
+                ></div>
+
+                <span
+                  class="mini-regulator__message-text"
+                  data-i18n="regulator.v6.name"
+                >
+                </span>
+              </div>
+
+              <div class="mini-regulator__number">
+                <span
+                  class="mini-regulator__message-text"
+                  data-i18n="regulator.v6.number"
+                >
+                </span>
+              </div>
+
+              <div class="mini-regulator__date">
+                <span
+                  class="mini-regulator__message-text"
+                  data-i18n="regulator.v6.date"
+                >
+                </span>
+                <div class="mini-regulator__download-box">
+                  <a href="https://lex.uz/ru/docs/5825751">
+                    <img
+                      class="mini-regulator__download"
+                      src="assets/chain.png"
+                      alt="Download"
+                    />
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <div class="mini-regulator__row">
+              <div class="mini-regulator__document">
+                <div
+                  class="mini-regulator__category"
+                  data-i18n="category_order"
+                ></div>
+
+                <span
+                  class="mini-regulator__message-text"
+                  data-i18n="regulator.v7.name"
+                >
+                </span>
+              </div>
+
+              <div class="mini-regulator__number">
+                <span
+                  class="mini-regulator__message-text"
+                  data-i18n="regulator.v7.number"
+                >
+                </span>
+              </div>
+
+              <div class="mini-regulator__date">
+                <span
+                  class="mini-regulator__message-text"
+                  data-i18n="regulator.v7.date"
+                >
+                </span>
+                <div class="mini-regulator__download-box">
+                  <a href="https://lex.uz/ru/docs/5371145">
+                    <img
+                      class="mini-regulator__download"
+                      src="assets/chain.png"
+                      alt="Download"
+                    />
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div id="parlament" class="mini-regulator__variant">
+          <div class="mini-reguator__box">
+            <div class="mini-regulator__row">
+              <div class="mini-regulator__document">
+                <span
+                  class="mini-regulator__message-title"
+                  data-i18n="violation_title"
+                ></span>
+              </div>
+
+              <div class="mini-regulator__number">
+                <span
+                  class="mini-regulator__message-title"
+                  data-i18n="num_title"
+                ></span>
+              </div>
+
+              <div class="mini-regulator__date">
+                <span
+                  class="mini-regulator__message-title"
+                  data-i18n="term_title"
+                ></span>
+              </div>
+            </div>
+
+            <div class="mini-regulator__row">
+              <div class="mini-regulator__document">
+                <div
+                  class="mini-regulator__category"
+                  data-i18n="category_resolution"
+                ></div>
+
+                <span
+                  class="mini-regulator__message-text"
+                  data-i18n="regulator.v8.name"
+                >
+                </span>
+              </div>
+
+              <div class="mini-regulator__number">
+                <span
+                  class="mini-regulator__message-text"
+                  data-i18n="regulator.v8.number"
+                >
+                </span>
+              </div>
+
+              <div class="mini-regulator__date">
+                <span
+                  class="mini-regulator__message-text"
+                  data-i18n="regulator.v8.date"
+                >
+                </span>
+                <div class="mini-regulator__download-box">
+                  <a href="https://lex.uz/ru/docs/6975160">
+                    <img
+                      class="mini-regulator__download"
+                      src="assets/chain.png"
+                      alt="Download"
+                    />
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <div class="mini-regulator__row">
+              <div class="mini-regulator__document">
+                <div
+                  class="mini-regulator__category"
+                  data-i18n="category_resolution"
+                ></div>
+
+                <span
+                  class="mini-regulator__message-text"
+                  data-i18n="regulator.v9.name"
+                >
+                </span>
+              </div>
+
+              <div class="mini-regulator__number">
+                <span
+                  class="mini-regulator__message-text"
+                  data-i18n="regulator.v9.number"
+                >
+                </span>
+              </div>
+
+              <div class="mini-regulator__date">
+                <span
+                  class="mini-regulator__message-text"
+                  data-i18n="regulator.v9.date"
+                >
+                </span>
+                <div class="mini-regulator__download-box">
+                  <a href="https://lex.uz/ru/docs/6898969">
+                    <img
+                      class="mini-regulator__download"
+                      src="assets/chain.png"
+                      alt="Download"
+                    />
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <div class="mini-regulator__row">
+              <div class="mini-regulator__document">
+                <div
+                  class="mini-regulator__category"
+                  data-i18n="category_resolution"
+                ></div>
+
+                <span
+                  class="mini-regulator__message-text"
+                  data-i18n="regulator.v10.name"
+                >
+                </span>
+              </div>
+
+              <div class="mini-regulator__number">
+                <span
+                  class="mini-regulator__message-text"
+                  data-i18n="regulator.v10.number"
+                >
+                </span>
+              </div>
+
+              <div class="mini-regulator__date">
+                <span
+                  class="mini-regulator__message-text"
+                  data-i18n="regulator.v10.date"
+                >
+                </span>
+                <div class="mini-regulator__download-box">
+                  <a href="https://lex.uz/ru/docs/244713">
+                    <img
+                      class="mini-regulator__download"
+                      src="assets/chain.png"
+                      alt="Download"
+                    />
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <div class="mini-regulator__row">
+              <div class="mini-regulator__document">
+                <div
+                  class="mini-regulator__category"
+                  data-i18n="category_resolution"
+                ></div>
+
+                <span
+                  class="mini-regulator__message-text"
+                  data-i18n="regulator.v11.name"
+                >
+                </span>
+              </div>
+
+              <div class="mini-regulator__number">
+                <span
+                  class="mini-regulator__message-text"
+                  data-i18n="regulator.v11.number"
+                >
+                </span>
+              </div>
+
+              <div class="mini-regulator__date">
+                <span
+                  class="mini-regulator__message-text"
+                  data-i18n="regulator.v11.date"
+                >
+                </span>
+                <div class="mini-regulator__download-box">
+                  <a href="https://lex.uz/ru/docs/6683491">
+                    <img
+                      class="mini-regulator__download"
+                      src="assets/chain.png"
+                      alt="Download"
+                    />
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div id="act" class="mini-regulator__variant">
+          <div class="mini-reguator__box">
+            <div class="mini-regulator__row">
+              <div class="mini-regulator__document">
+                <span
+                  class="mini-regulator__message-title"
+                  data-i18n="violation_title"
+                ></span>
+              </div>
+
+              <div class="mini-regulator__number">
+                <span
+                  class="mini-regulator__message-title"
+                  data-i18n="num_title"
+                ></span>
+              </div>
+
+              <div class="mini-regulator__date">
+                <span
+                  class="mini-regulator__message-title"
+                  data-i18n="term_title"
+                ></span>
+              </div>
+            </div>
+
+            <div class="mini-regulator__row">
+              <div class="mini-regulator__document">
+                <div
+                  class="mini-regulator__category"
+                  data-i18n="category_command"
+                ></div>
+
+                <span
+                  class="mini-regulator__message-text"
+                  data-i18n="regulator.v12.name"
+                >
+                </span>
+              </div>
+
+              <div class="mini-regulator__number">
+                <span
+                  class="mini-regulator__message-text"
+                  data-i18n="regulator.v12.number"
+                >
+                </span>
+              </div>
+
+              <div class="mini-regulator__date">
+                <span
+                  class="mini-regulator__message-text"
+                  data-i18n="regulator.v12.date"
+                >
+                </span>
+                <div class="mini-regulator__download-box">
+                  <a href="https://lex.uz/ru/docs/6987375">
+                    <img
+                      class="mini-regulator__download"
+                      src="assets/chain.png"
+                      alt="Download"
+                    />
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <div class="mini-regulator__row">
+              <div class="mini-regulator__document">
+                <div
+                  class="mini-regulator__category"
+                  data-i18n="category_command"
+                ></div>
+
+                <span
+                  class="mini-regulator__message-text"
+                  data-i18n="regulator.v13.name"
+                >
+                </span>
+              </div>
+
+              <div class="mini-regulator__number">
+                <span
+                  class="mini-regulator__message-text"
+                  data-i18n="regulator.v13.number"
+                >
+                </span>
+              </div>
+
+              <div class="mini-regulator__date">
+                <span
+                  class="mini-regulator__message-text"
+                  data-i18n="regulator.v13.date"
+                >
+                </span>
+                <div class="mini-regulator__download-box">
+                  <a href="https://lex.uz/ru/docs/6783404">
+                    <img
+                      class="mini-regulator__download"
+                      src="assets/chain.png"
+                      alt="Download"
+                    />
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <div class="mini-regulator__row">
+              <div class="mini-regulator__document">
+                <div
+                  class="mini-regulator__category"
+                  data-i18n="category_command"
+                ></div>
+
+                <span
+                  class="mini-regulator__message-text"
+                  data-i18n="regulator.v14.name"
+                >
+                </span>
+              </div>
+
+              <div class="mini-regulator__number">
+                <span
+                  class="mini-regulator__message-text"
+                  data-i18n="regulator.v14.number"
+                >
+                </span>
+              </div>
+
+              <div class="mini-regulator__date">
+                <span
+                  class="mini-regulator__message-text"
+                  data-i18n="regulator.v14.date"
+                >
+                </span>
+                <div class="mini-regulator__download-box">
+                  <a href="https://lex.uz/ru/docs/2038463">
+                    <img
+                      class="mini-regulator__download"
+                      src="assets/chain.png"
+                      alt="Download"
+                    />
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <div class="mini-regulator__row">
+              <div class="mini-regulator__document">
+                <div
+                  class="mini-regulator__category"
+                  data-i18n="category_command"
+                ></div>
+
+                <span
+                  class="mini-regulator__message-text"
+                  data-i18n="regulator.v15.name"
+                >
+                </span>
+              </div>
+
+              <div class="mini-regulator__number">
+                <span
+                  class="mini-regulator__message-text"
+                  data-i18n="regulator.v15.number"
+                >
+                </span>
+              </div>
+
+              <div class="mini-regulator__date">
+                <span
+                  class="mini-regulator__message-text"
+                  data-i18n="regulator.v15.date"
+                >
+                </span>
+                <div class="mini-regulator__download-box">
+                  <a href="https://lex.uz/ru/docs/660020">
+                    <img
+                      class="mini-regulator__download"
+                      src="assets/chain.png"
+                      alt="Download"
+                    />
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <div class="mini-regulator__row">
+              <div class="mini-regulator__document">
+                <div
+                  class="mini-regulator__category"
+                  data-i18n="category_command"
+                ></div>
+
+                <span
+                  class="mini-regulator__message-text"
+                  data-i18n="regulator.v16.name"
+                >
+                </span>
+              </div>
+
+              <div class="mini-regulator__number">
+                <span
+                  class="mini-regulator__message-text"
+                  data-i18n="regulator.v16.number"
+                >
+                </span>
+              </div>
+
+              <div class="mini-regulator__date">
+                <span
+                  class="mini-regulator__message-text"
+                  data-i18n="regulator.v16.date"
+                >
+                </span>
+                <div class="mini-regulator__download-box">
+                  <a href="https://lex.uz/ru/docs/1451535">
+                    <img
+                      class="mini-regulator__download"
+                      src="assets/chain.png"
+                      alt="Download"
+                    />
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <div class="mini-regulator__row">
+              <div class="mini-regulator__document">
+                <div
+                  class="mini-regulator__category"
+                  data-i18n="category_command"
+                ></div>
+
+                <span
+                  class="mini-regulator__message-text"
+                  data-i18n="regulator.v17.name"
+                >
+                </span>
+              </div>
+
+              <div class="mini-regulator__number">
+                <span
+                  class="mini-regulator__message-text"
+                  data-i18n="regulator.v17.number"
+                >
+                </span>
+              </div>
+
+              <div class="mini-regulator__date">
+                <span
+                  class="mini-regulator__message-text"
+                  data-i18n="regulator.v17.date"
+                >
+                </span>
+                <div class="mini-regulator__download-box">
+                  <a href="https://lex.uz/ru/docs/306777">
+                    <img
+                      class="mini-regulator__download"
+                      src="assets/chain.png"
+                      alt="Download"
+                    />
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <p data-i18n="footer"></p>
+    </footer>
+
+    <script src="https://unpkg.com/i18next@23.7.6/dist/umd/i18next.min.js"></script>
+    <script src="main.js"></script>
+    <script src="regulator.js"></script>
+  </body>
+</html>
